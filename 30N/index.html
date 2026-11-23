@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Concentraciones 30N - Asamblea Andaluza por la Educación Pública</title>
+    <meta
+      name="description"
+      content="30 de noviembre a las 18:00 h: concentraciones en las ocho provincias andaluzas en apoyo a la educación pública madrileña y contra la represión y la censura. Lugares de cada provincia y cartel editable."
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <style>
+      .hero {
+        background: linear-gradient(135deg, var(--verde-oscuro) 0%, var(--verde-principal) 100%);
+        color: white;
+        border-left: none;
+        text-align: center;
+        padding: 2.5rem 1.5rem;
+      }
+      .hero h2 { color: #F4C430; font-size: clamp(2rem, 7vw, 3.8rem); line-height: 1.05; margin: 0.5rem 0; border: none; letter-spacing: 1px; }
+      .hero p { color: white; margin: 0.5rem 0; }
+      .hero .fecha { font-size: clamp(6rem, 24vw, 11rem); font-weight: 900; color: #F4C430; line-height: 1; letter-spacing: 2px; margin: 0; }
+      .hero .lema { font-size: clamp(1.2rem, 4vw, 2rem); font-weight: 900; line-height: 1.2; }
+      .hero .hora { font-size: clamp(1.8rem, 6vw, 3rem); font-weight: 900; letter-spacing: 2px; line-height: 1.1; }
+      .btn {
+        display: inline-block;
+        padding: 0.85rem 1.6rem;
+        margin: 0.5rem;
+        border-radius: 8px;
+        font-weight: bold;
+        text-decoration: none;
+        background: #F4C430;
+        color: #333 !important;
+        border: none !important;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .btn:hover { transform: translateY(-3px); box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25); }
+      .provincias { list-style: none; padding: 0; }
+      .provincias li {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem 1rem;
+        background: white;
+        border-radius: 10px;
+        padding: 0.75rem 1rem;
+        margin-bottom: 0.6rem;
+        box-shadow: 0 1px 4px rgba(31, 122, 61, 0.1);
+      }
+      .provincias .provincia {
+        flex: 0 0 7rem;
+        font-weight: bold;
+        color: var(--verde-principal);
+      }
+      .provincias .pendiente { color: #777; font-style: italic; }
+      .centro { text-align: center; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img
+        id="logo"
+        src="../img/logo.png"
+        width="220"
+        height="220"
+        alt="Logo de la Asamblea Andaluza por la Educación Pública"
+      />
+      <h1>Asamblea Andaluza por la Educación Pública</h1>
+    </header>
+
+    <nav class="navbar">
+      <div class="nav-container">
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="../como-participar.html">Cómo participar</a></li>
+          <li><a href="../como-nos-organizamos.html">Cómo nos organizamos</a></li>
+          <li><a href="../que-pedimos.html">Qué pedimos</a></li>
+          <li><a href="../que-hemos-hecho.html">Qué hemos hecho</a></li>
+          <li><a href="../hacia-donde-vamos.html">Hacia dónde vamos</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="concentraciones-30n">
+        <p class="lema">LA EDUCACIÓN PÚBLICA ANDALUZA SE DECLARA EN REBELDÍA FRENTE A LA REPRESIÓN Y LA CENSURA</p>
+        <p class="fecha">30N</p>
+        <h2>CONCENTRACIONES EN LAS OCHO PROVINCIAS</h2>
+        <p class="hora">18:00 H</p>
+        <p>Gobierne quien gobierne, la lucha sigue.</p>
+      </section>
+
+      <section id="que-vamos-a-hacer">
+        <h3>Qué vamos a hacer</h3>
+        <p>
+          El <strong>lunes 30 de noviembre, a las 18:00 h</strong>, la Asamblea Andaluza por la Educación Pública
+          convoca concentraciones en las <strong>ocho provincias andaluzas</strong>. Será el día siguiente de las
+          elecciones, para dejar claro que la lucha sigue independientemente del resultado.
+        </p>
+        <p>Nos concentramos para:</p>
+        <ul>
+          <li>Apoyar al movimiento en defensa de la educación pública en <strong>Madrid</strong>.</li>
+          <li>Denunciar la <strong>violencia policial</strong>, la <strong>represión y la censura</strong> que sufre el profesorado madrileño.</li>
+          <li>Mostrar que los resultados electorales no condicionan la movilización andaluza.</li>
+        </ul>
+      </section>
+
+      <section id="lugares">
+        <h3>Dónde en cada provincia</h3>
+        <p>Cada provincia decide el lugar de su concentración. Iremos actualizando esta lista.</p>
+        <ul class="provincias">
+          <li><span class="provincia">Almería</span> <span class="pendiente">Lugar por determinar</span></li>
+          <li><span class="provincia">Cádiz</span> <span class="pendiente">Lugar por determinar</span></li>
+          <li><span class="provincia">Córdoba</span> <span class="pendiente">Lugar por determinar</span></li>
+          <li><span class="provincia">Granada</span> <span class="pendiente">Lugar por determinar</span></li>
+          <li><span class="provincia">Huelva</span> <span class="pendiente">Lugar por determinar</span></li>
+          <li><span class="provincia">Jaén</span> <span class="pendiente">Lugar por determinar</span></li>
+          <li><span class="provincia">Málaga</span> <span class="pendiente">Lugar por determinar</span></li>
+          <li><span class="provincia">Sevilla</span> <span class="pendiente">Lugar por determinar</span></li>
+        </ul>
+      </section>
+
+      <section id="material">
+        <h3>Material para las provincias</h3>
+        <p>
+          Hemos preparado un <strong>cartel editable en Canva</strong> para que cada provincia anuncie
+          el lugar de su concentración. Ábrelo, haz una copia, añade el sitio de tu provincia y difúndelo.
+        </p>
+        <p class="centro">
+          <a class="btn" href="https://canva.link/o3a514gc6t6wjs1" target="_blank" rel="noopener">🎨 Cartel editable (Canva)</a>
+        </p>
+      </section>
+
+      <section id="contacto">
+        <h3>Contacto</h3>
+        <p>
+          ¿Dudas o quieres organizar la concentración de tu provincia?
+          <a href="mailto:asambleaandaluzaporlaeducacion@gmail.com">asambleaandaluzaporlaeducacion@gmail.com</a>
+          ·
+          <a href="https://www.instagram.com/asambleaandedupublica/" target="_blank" rel="noopener">Instagram</a>
+        </p>
+      </section>
+    </main>
+    <script src="../js/script.js" defer></script>
+  </body>
+</html>
