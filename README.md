@@ -20,7 +20,7 @@ La página de inicio muestra un calendario de fechas relevantes para la educaci�
 4. En la hoja: *Archivo > Compartir > Publicar en la Web*, elige la pestaña de respuestas y el formato **CSV**, y copia el enlace.
 5. En `js/calendario.js`, rellena `csvUrl` con ese enlace y `formUrl` con el enlace público del formulario ("Enviar" > icono de enlace).
 
-Mientras `csvUrl` esté vacío, el calendario muestra unas fechas de ejemplo (marcadas como "(ejemplo)") y el botón de proponer apunta a `#`. Al rellenar `csvUrl` se usan las fechas reales; conviene borrar entonces la función `eventosDeEjemplo`.
+La sección está oculta en `index.html` (atributo `hidden` en `<section id="calendario">`); quítalo para publicarla. Mientras `csvUrl` esté vacío, el calendario muestra unas fechas de ejemplo (marcadas como "(ejemplo)") y el botón de proponer apunta a `#`. Al rellenar `csvUrl` se usan las fechas reales; conviene borrar entonces la función `eventosDeEjemplo`.
 
 ### Moderación
 
