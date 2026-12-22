@@ -311,3 +311,117 @@ p {
     margin: 0.5rem 0 !important;
   }
 }
+
+/* Calendario colaborativo */
+#calendario [hidden] {
+  display: none !important;
+}
+
+.cal-barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.cal-barra select {
+  font: inherit;
+  font-size: 1rem;
+  padding: 0.4rem 0.6rem;
+  border: 2px solid var(--verde-principal);
+  border-radius: 6px;
+  background: white;
+}
+
+.cal-boton {
+  display: inline-block;
+  margin-left: auto;
+  padding: 0.6rem 1.2rem;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  color: white !important;
+  background: var(--verde-principal);
+  border: none !important;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.cal-boton:hover {
+  background: var(--verde-oscuro);
+}
+
+.cal-mes-titulo {
+  margin: 1.5rem 0 0.5rem;
+  font-size: 1.2rem;
+  text-transform: capitalize;
+  color: var(--verde-oscuro);
+}
+
+.cal-evento {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: white;
+  border: 1px solid var(--verde-principal);
+  border-radius: 8px;
+}
+
+.cal-fecha {
+  flex: 0 0 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0;
+  color: white;
+  background: var(--verde-principal);
+  border-radius: 6px;
+  line-height: 1.1;
+}
+
+.cal-dia {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.cal-mes {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.cal-cuerpo {
+  min-width: 0;
+}
+
+.cal-titulo {
+  margin: 0 0 0.2rem;
+  font-size: 1.15rem;
+  overflow-wrap: anywhere;
+}
+
+.cal-meta,
+.cal-desc {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.cal-meta {
+  color: var(--texto-claro);
+}
+
+.cal-enlace {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.cal-estado,
+.cal-nota {
+  text-align: center;
+  font-size: 1rem;
+}

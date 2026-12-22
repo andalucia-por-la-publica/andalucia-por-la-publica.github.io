@@ -38,6 +38,24 @@
     </nav>
 
     <main>
+      <section id="calendario">
+        <h2 style="color: var(--verde-principal); margin-top: 0;">📅 Calendario de la educación pública</h2>
+        <p>Fechas relevantes para la escuela pública, enviadas por vosotras y vosotros. ¿Sabes de una asamblea, concentración, claustro o jornada? Añádela.</p>
+
+        <div class="cal-barra">
+          <label for="calendario-provincia">Provincia:</label>
+          <select id="calendario-provincia">
+            <option value="">Todas</option>
+          </select>
+          <a id="calendario-proponer" class="cal-boton" href="#" target="_blank" rel="noopener noreferrer">➕ Proponer una fecha</a>
+        </div>
+
+        <p id="calendario-estado" class="cal-estado" role="status">Cargando fechas…</p>
+        <div id="calendario-lista"></div>
+        <p style="text-align: center;"><button type="button" id="calendario-mas" class="cal-boton" hidden>Ver más fechas</button></p>
+        <p class="cal-nota"><em>Las propuestas se revisan antes de publicarse.</em></p>
+      </section>
+
       <section id="logo-asamblea" style="padding: 1.5rem; background: var(--verde-claro); border-radius: 8px; margin-bottom: 2rem;">
         <h2 style="color: var(--verde-principal); margin-top: 0;">Logo de la Asamblea</h2>
         <p style="text-align: center;">Descarga el logo para usarlo en tus materiales, carteles y redes:</p>
@@ -316,18 +334,8 @@
         </style>
       </section>
 
-      <section id="concentraciones-30n" style="padding: 1.5rem; background: var(--verde-claro); border-radius: 8px; margin-bottom: 2rem; text-align: center;">
-        <h2 style="color: var(--verde-principal); margin-top: 0;">30N: concentraciones en las ocho provincias</h2>
-        <p>Lunes 30 de noviembre a las 18:00 h. Lugares de cada provincia y cartel editable.</p>
-        <p><a href="30N/" style="display: inline-block; padding: 0.75rem 1.5rem; background: var(--verde-principal); color: white; text-decoration: none; border-radius: 4px; font-weight: bold;">Ver la página del 30N</a></p>
-      </section>
-
-      <section id="huelga-11n" style="padding: 1.5rem; background: var(--verde-claro); border-radius: 8px; margin-bottom: 2rem; text-align: center;">
-        <h2 style="color: var(--verde-principal); margin-top: 0;">Huelga Educativa Andaluza del 11N</h2>
-        <p>Carteles y tríptico de la huelga del 11 de noviembre.</p>
-        <p><a href="11N/" style="display: inline-block; padding: 0.75rem 1.5rem; background: var(--verde-principal); color: white; text-decoration: none; border-radius: 4px; font-weight: bold;">Ver la página del 11N</a></p>
-      </section>
     </main>
     <script src="js/script.js" defer></script>
+    <script src="js/calendario.js" defer></script>
   </body>
 </html>
